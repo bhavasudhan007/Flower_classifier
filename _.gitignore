@@ -1,0 +1,4 @@
+flower_photos/
+*.tgz
+.ipynb_checkpoints/
+__pycache__/
