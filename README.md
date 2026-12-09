@@ -10,11 +10,11 @@ Photos are NOT included in this repository.
 ## Results
 | Model | Validation accuracy | Test accuracy |
 |---|---|---|
-| Baseline CNN (from scratch) | __% | __% |
-| MobileNetV2, frozen base | __% | – |
-| MobileNetV2, fine-tuned | __% | __% |
+| Baseline CNN (from scratch) | 63.6% | 64.8% |
+| MobileNetV2, frozen base | 89.3% | – |
+| MobileNetV2, fine-tuned | 90.2% | 89.8% |
 
-Chosen confidence threshold: __% (accuracy on answered photos: __%, share answered: __%).
+Chosen confidence threshold: 70% (accuracy on answered photos: 94.5%, share answered: 88%).
 
 ## How to run
 Open `notebooks/flower_classifier.ipynb` in Google Colab (GPU runtime) and Run all.
